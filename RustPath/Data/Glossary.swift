@@ -30,6 +30,6 @@ enum Glossary {
         GlossaryTerm(term: "Trait", definition: "A set of methods that types can implement to share behaviour, similar to an interface.", lessonID: "traits"),
         GlossaryTerm(term: "unsafe", definition: "A keyword that unlocks operations the compiler cannot check, like dereferencing raw pointers. Most code never needs it.", lessonID: nil),
         GlossaryTerm(term: "Vec<T>", definition: "A growable list stored on the heap. Create one with Vec::new() or the vec! macro.", lessonID: "collections"),
-        GlossaryTerm(term: "?", definition: "The question-mark operator: unwraps Ok/Some, or returns the Err/None early from the current function.", lessonID: "errors"),
+        GlossaryTerm(term: "? operator", definition: "The question-mark operator: unwraps Ok/Some, or returns the Err/None early from the current function.", lessonID: "errors"),
     ]
 }
