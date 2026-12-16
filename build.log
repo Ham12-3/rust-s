@@ -1,0 +1,463 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild build -project RustPath.xcodeproj -scheme RustPath -configuration Debug -destination id=EDC6EEC2-B004-4673-96EA-C5EA1FF59B25 -derivedDataPath build CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:EDC6EEC2-B004-4673-96EA-C5EA1FF59B25, OS:26.5, name:iPhone 17 Pro }
+{ platform:iOS Simulator, arch:x86_64, id:EDC6EEC2-B004-4673-96EA-C5EA1FF59B25, OS:26.5, name:iPhone 17 Pro }
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'RustPath' in project 'RustPath' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/rust-s/rust-s/RustPath/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 4c82719d4cbe00963b3e7103490f86f6
+Build description path: /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/XCBuildData/4c82719d4cbe00963b3e7103490f86f6.xcbuilddata
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk /Users/runner/work/rust-s/rust-s/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+    cd /Users/runner/work/rust-s/rust-s/RustPath.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -o /Users/runner/work/rust-s/rust-s/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/rust-s/rust-s/build/Build/Products
+    cd /Users/runner/work/rust-s/rust-s/RustPath.xcodeproj
+    builtin-create-build-directory /Users/runner/work/rust-s/rust-s/build/Build/Products
+
+CreateBuildDirectory /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex
+    cd /Users/runner/work/rust-s/rust-s/RustPath.xcodeproj
+    builtin-create-build-directory /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex
+
+WriteAuxiliaryFile /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath-cc0939fea2c2826d62987e5c559b39aa-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/runner/work/rust-s/rust-s/RustPath.xcodeproj
+    write-file /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath-cc0939fea2c2826d62987e5c559b39aa-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/rust-s/rust-s/RustPath.xcodeproj
+    builtin-create-build-directory /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator
+    cd /Users/runner/work/rust-s/rust-s/RustPath.xcodeproj
+    builtin-create-build-directory /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/rust-s/rust-s/RustPath.xcodeproj
+    builtin-create-build-directory /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/runner/work/rust-s/rust-s/RustPath.xcodeproj
+    builtin-create-build-directory /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/empty-RustPath.plist (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    write-file /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/empty-RustPath.plist
+
+WriteAuxiliaryFile /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath.hmap (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    write-file /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath.hmap
+
+WriteAuxiliaryFile /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath.DependencyStaticMetadataFileList (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    write-file /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath.DependencyMetadataFileList (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    write-file /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-project-headers.hmap (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    write-file /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-own-target-headers.hmap (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    write-file /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-generated-files.hmap (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    write-file /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-all-target-headers.hmap (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    write-file /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-all-non-framework-target-headers.hmap (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    write-file /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-DebugDylibPath-normal-arm64.txt (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    write-file /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-DebugDylibInstallName-normal-arm64.txt (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    write-file /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-DebugDylibInstallName-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath_const_extract_protocols.json (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    write-file /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.SwiftFileList (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    write-file /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.SwiftConstValuesFileList (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    write-file /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.LinkFileList (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    write-file /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath-OutputFileMap.json (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    write-file /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath-OutputFileMap.json
+
+MkDir /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    /bin/mkdir -p /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app
+
+Ld /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app/__preview.dylib normal (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator -F/Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator -install_name @rpath/RustPath.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath_dependency_info.dat -o /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app/__preview.dylib
+
+MkDir /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/assetcatalog_output/unthinned (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    /bin/mkdir -p /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/assetcatalog_output/thinned (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    /bin/mkdir -p /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/rust-s/rust-s/RustPath/Assets.xcassets (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/rust-s/rust-s/RustPath/Assets.xcassets --compile /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 17.0 --platform iphonesimulator --bundle-identifier com.example.RustPath --generate-swift-asset-symbols /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CompileAssetCatalogVariant thinned /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app /Users/runner/work/rust-s/rust-s/RustPath/Assets.xcassets (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/rust-s/rust-s/RustPath/Assets.xcassets --compile /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --filter-for-thinning-device-configuration iPhone18,1 --filter-for-device-os-version 26.5 --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 17.0 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver RustPath normal arm64 com.apple.xcode.tools.swift.compiler (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name RustPath -Onone @/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/rust-s/rust-s/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator -F /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64 -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/rust-s/rust-s/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-generated-files.hmap -Xcc -I/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-own-target-headers.hmap -Xcc -I/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-project-headers.hmap -Xcc -I/Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath-Swift.h -working-directory /Users/runner/work/rust-s/rust-s -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/_AvailabilityInternal-C82KM5ZDCSGLDNDP9NBHP96KN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/_Builtin_stddef-55H4LTVCT20RTR82XSF55ULJY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/_Builtin_stdbool-29JZRIZUKYM345J6T1TI07DL5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/ptrcheck-40TCFERASWSSJVZWS5V2F5VWW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/DeveloperToolsSupport-DT2FJNZU9AGZ2CRC8MDO3M3NI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/SwiftShims-5LER9QGASEGP6I0ZYOQ9M282O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/_DarwinFoundation1-EL7Z5XUHMORP8SQ256W0CK2F3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/ptrauth-BPBE19F9F0AVGYPO75NYIBVYM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/_Builtin_float-8UD9OLL7WI2M4NNLUQ0YI0XWM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/_SwiftConcurrencyShims-C7F8SZ1FD0WVBWDLDBM3B5ICQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/_Builtin_limits-4Z38O6OQK4NVLH2SBQ005GKU6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/_Builtin_stdarg-3S8K4639UK7BQVQGJ7H9N2O00.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/_DarwinFoundation2-6A18BP6VC3JD0ZPGAIM5MGUEQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/sys_types-9PWJLF3GNHK1LMOG0290Y23P5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/_Builtin_tgmath-BRQDJS63TGP1B86DWB9HVOWWK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/_Builtin_stdint-15Z930O3YST81U4UHML043D7F.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/_DarwinFoundation3-HI5TVH91CJ2EBPZ0KFAGS2L7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/_Builtin_intrinsics-779VHL4WYR7XXAWDTFHQ5YCZL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/_Builtin_stdatomic-3LGGE7SVPKKIQDP2BMBN0SNGH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/_Builtin_inttypes-I8Z30W7AE3QSX567LTGCNY2X.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/Darwin-4KPLCDZD0NFTI16WVLZ3K94NK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/simd-6U5I8L8ZD4R1T3ZM9CQAGVBCO.pcm
+
+LinkAssetCatalog /Users/runner/work/rust-s/rust-s/RustPath/Assets.xcassets (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    builtin-linkAssetCatalog --thinned /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app --plist-output /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app/Assets.car (in target 'RustPath' from project 'RustPath')
+
+ProcessInfoPlistFile /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app/Info.plist /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/empty-RustPath.plist (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    builtin-infoPlistUtility /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/empty-RustPath.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/assetcatalog_generated_info.plist -o /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app/Info.plist
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/ObjectiveC-BDR4U7BTVJTO9ER1AG86VLNVY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/MachO-AL7OQV9R85R5ONN1N8B6GRPH3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/Spatial-6GI6LCY2TKCD2ACXUWJZNMMU9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/os_object-1QW653ZX9LW49SXEGCCQ3HEH6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/os_workgroup-4GTGAC1UAFR6ABISEI8RR16V1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/Dispatch-B59LR0ASELNB87V3VIP5GK97C.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/CoreFoundation-6JPK0M9CVPT7D27XLM8AXDVFI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/XPC-77VU0M6S5A5CBEQ5LFYDMLJIK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/os-27K8CAPTVJWXHBYETLXZ3D777.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/CFNetwork-ADVFLDCHV8NK79W6BUPA8VXAC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/Security-ABY1RHY1IWJP180YYQMUEGFJ2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/CoreGraphics-2M3UP0LDBTWHCA0SFB0QCVTZQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/Foundation-2MTKQVZJA0UWZ0ALXV7085YXH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/ImageIO-28OA48R435LVWFM0J313FFKAV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/CoreText-4Z1PFCRO39WFTBXYQKI6BGXBH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/CoreTransferable-CS3RRPYZ19SMAC6HHR05ZHZAF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/CoreData-8UMN0PPQYGX9KDL1ONHHKMI7L.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/Accessibility-61JE4E5KNQVBZL4D8Q494SD3A.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/Symbols-D3Y9FWCJZ2TBQF1N6X7711Q7W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/OpenGLES-75VSCF6X79NMPXRY6TJDEOAFK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/IOSurface-F0KG1CZ3BMFW0OG5RCJBVH4VV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/UserNotifications-6X1ZSUALZYCXWWFF4O2RTK7ZW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/FileProvider-BM1MAWBIB7RC4TOGA5WWJBUHE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/DataDetection-DCNO55D6KKGEMN3Q55O7IQNR8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/UIUtilities-294WJJUSL3DGEFWJSRQ8A8KF7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/OSLog-2TUS8KMDWX5J1UPFDY8YP7B3O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/Metal-ARMH487QAV3QV7WEQNDARGNOJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/UniformTypeIdentifiers-4HRSQYWWE9NI8RLQOIFOA65Z9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/CoreVideo-71PDT98OHOQ5VZMBN7L4NKL0T.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/CoreImage-7J65FOWU7W3P61D4A23SW9IAM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/QuartzCore-7SX7MV97GG8W5781QKLEAP42J.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/SwiftUICore-DLWG31M48L80KLNPHP25QAFGC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/UIKit-BB29VQ1D4VF625DDL8SNXTDNP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/SwiftUI-B2BR12K9FZLBRZT213580VRX9.pcm
+
+SwiftCompile normal arm64 Compiling\ ProgressStore.swift,\ CodeBlockView.swift,\ ContentView.swift,\ GlossaryView.swift,\ LessonBlockView.swift,\ LessonDetailView.swift /Users/runner/work/rust-s/rust-s/RustPath/Store/ProgressStore.swift /Users/runner/work/rust-s/rust-s/RustPath/Views/CodeBlockView.swift /Users/runner/work/rust-s/rust-s/RustPath/Views/ContentView.swift /Users/runner/work/rust-s/rust-s/RustPath/Views/GlossaryView.swift /Users/runner/work/rust-s/rust-s/RustPath/Views/LessonBlockView.swift /Users/runner/work/rust-s/rust-s/RustPath/Views/LessonDetailView.swift (in target 'RustPath' from project 'RustPath')
+
+SwiftCompile normal arm64 /Users/runner/work/rust-s/rust-s/RustPath/Store/ProgressStore.swift (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rust-s/rust-s/RustPath/Views/CodeBlockView.swift (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rust-s/rust-s/RustPath/Views/ContentView.swift (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rust-s/rust-s/RustPath/Views/GlossaryView.swift (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rust-s/rust-s/RustPath/Views/LessonBlockView.swift (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rust-s/rust-s/RustPath/Views/LessonDetailView.swift (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    
+
+SwiftCompile normal arm64 Compiling\ RustPathApp.swift,\ Glossary.swift,\ LessonLibrary.swift,\ Lessons+Advanced.swift,\ Lessons+Beginner.swift,\ Lessons+Intermediate.swift,\ Lesson.swift /Users/runner/work/rust-s/rust-s/RustPath/App/RustPathApp.swift /Users/runner/work/rust-s/rust-s/RustPath/Data/Glossary.swift /Users/runner/work/rust-s/rust-s/RustPath/Data/LessonLibrary.swift /Users/runner/work/rust-s/rust-s/RustPath/Data/Lessons+Advanced.swift /Users/runner/work/rust-s/rust-s/RustPath/Data/Lessons+Beginner.swift /Users/runner/work/rust-s/rust-s/RustPath/Data/Lessons+Intermediate.swift /Users/runner/work/rust-s/rust-s/RustPath/Models/Lesson.swift (in target 'RustPath' from project 'RustPath')
+
+SwiftCompile normal arm64 /Users/runner/work/rust-s/rust-s/RustPath/App/RustPathApp.swift (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rust-s/rust-s/RustPath/Data/Glossary.swift (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rust-s/rust-s/RustPath/Data/LessonLibrary.swift (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rust-s/rust-s/RustPath/Data/Lessons+Advanced.swift (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rust-s/rust-s/RustPath/Data/Lessons+Beginner.swift (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rust-s/rust-s/RustPath/Data/Lessons+Intermediate.swift (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rust-s/rust-s/RustPath/Models/Lesson.swift (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ RustPath (in target 'RustPath' from project 'RustPath')
+
+EmitSwiftModule normal arm64 (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    
+
+SwiftCompile normal arm64 Compiling\ LessonListView.swift,\ PracticeView.swift,\ QuizView.swift,\ RustHighlighter.swift,\ StatsView.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/rust-s/rust-s/RustPath/Views/LessonListView.swift /Users/runner/work/rust-s/rust-s/RustPath/Views/PracticeView.swift /Users/runner/work/rust-s/rust-s/RustPath/Views/QuizView.swift /Users/runner/work/rust-s/rust-s/RustPath/Views/RustHighlighter.swift /Users/runner/work/rust-s/rust-s/RustPath/Views/StatsView.swift /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'RustPath' from project 'RustPath')
+
+SwiftCompile normal arm64 /Users/runner/work/rust-s/rust-s/RustPath/Views/LessonListView.swift (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rust-s/rust-s/RustPath/Views/PracticeView.swift (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rust-s/rust-s/RustPath/Views/QuizView.swift (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rust-s/rust-s/RustPath/Views/RustHighlighter.swift (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rust-s/rust-s/RustPath/Views/StatsView.swift (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for RustPath (in target 'RustPath' from project 'RustPath')
+
+SwiftDriver\ Compilation\ Requirements RustPath normal arm64 com.apple.xcode.tools.swift.compiler (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name RustPath -Onone @/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/rust-s/rust-s/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator -F /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64 -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/rust-s/rust-s/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-generated-files.hmap -Xcc -I/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-own-target-headers.hmap -Xcc -I/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-project-headers.hmap -Xcc -I/Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath-Swift.h -working-directory /Users/runner/work/rust-s/rust-s -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling LessonListView.swift, PracticeView.swift, QuizView.swift, RustHighlighter.swift, StatsView.swift, GeneratedAssetSymbols.swift (in target 'RustPath' from project 'RustPath')
+
+SwiftDriverJobDiscovery normal arm64 Compiling RustPathApp.swift, Glossary.swift, LessonLibrary.swift, Lessons+Advanced.swift, Lessons+Beginner.swift, Lessons+Intermediate.swift, Lesson.swift (in target 'RustPath' from project 'RustPath')
+
+SwiftDriverJobDiscovery normal arm64 Compiling ProgressStore.swift, CodeBlockView.swift, ContentView.swift, GlossaryView.swift, LessonBlockView.swift, LessonDetailView.swift (in target 'RustPath' from project 'RustPath')
+
+SwiftMergeGeneratedHeaders /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/DerivedSources/RustPath-Swift.h /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath-Swift.h (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath-Swift.h -o /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/DerivedSources/RustPath-Swift.h
+
+SwiftDriver\ Compilation RustPath normal arm64 com.apple.xcode.tools.swift.compiler (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name RustPath -Onone @/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/rust-s/rust-s/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator -F /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64 -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/rust-s/rust-s/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/rust-s/rust-s/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-generated-files.hmap -Xcc -I/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-own-target-headers.hmap -Xcc -I/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-project-headers.hmap -Xcc -I/Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath-Swift.h -working-directory /Users/runner/work/rust-s/rust-s -experimental-emit-module-separately -disable-cmo
+
+Copy /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.swiftdoc (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.swiftdoc /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.abi.json (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.abi.json /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.swiftmodule (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.swiftmodule /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Ld /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app/RustPath.debug.dylib normal (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator -F/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.LinkFileList -install_name @rpath/RustPath.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.swiftmodule @/Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app/RustPath.debug.dylib
+
+Copy /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.swiftsourceinfo (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.swiftsourceinfo /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+ConstructStubExecutorLinkFileList /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-ExecutorLinkFileList-normal-arm64.txt (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    construct-stub-executor-link-file-list /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app/RustPath.debug.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'RustPath' from project 'RustPath')
+
+Ld /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app/RustPath normal (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator -F/Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath-ExecutorLinkFileList-normal-arm64.txt /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app/RustPath.debug.dylib -o /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app/RustPath
+
+ExtractAppIntentsMetadata (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.vAqYpm/Metal.xctoolchain --module-name RustPath --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 17.0 --bundle-identifier com.example.RustPath --output /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app --target-triple arm64-apple-ios17.0-simulator --binary-file /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app/RustPath --dependency-file /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath_dependency_info.dat --stringsdata-file /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.SwiftFileList --metadata-file-list /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/Objects-normal/arm64/RustPath.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-16 17:01:05.644 appintentsmetadataprocessor[6592:22234] Starting appintentsmetadataprocessor export
+2026-12-16 17:01:05.663 appintentsmetadataprocessor[6592:22234] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app/RustPath.debug.dylib --scan-folder /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app/Frameworks --scan-folder /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app/PlugIns --scan-folder /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app/SystemExtensions --scan-folder /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.vAqYpm/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+AppIntentsSSUTraining (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app/Info.plist --temp-dir-path /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/ssu --bundle-id com.example.RustPath --product-path /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app --extracted-metadata-path /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app/Metadata.appintents --metadata-file-list /Users/runner/work/rust-s/rust-s/build/Build/Intermediates.noindex/RustPath.build/Debug-iphonesimulator/RustPath.build/RustPath.DependencyMetadataFileList --source-file /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app/Info.plist --archive-ssu-assets
+2026-12-16 17:01:05.749 appintentsnltrainingprocessor[6596:22241] Parsing options for appintentsnltrainingprocessor
+2026-12-16 17:01:05.750 appintentsnltrainingprocessor[6596:22241] Starting AppIntents SSU YAML Generation
+2026-12-16 17:01:05.757 appintentsnltrainingprocessor[6596:22241] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    builtin-RegisterExecutionPolicyException /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app
+
+Validate /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    builtin-validationUtility /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app (in target 'RustPath' from project 'RustPath')
+    cd /Users/runner/work/rust-s/rust-s
+    /usr/bin/touch -c /Users/runner/work/rust-s/rust-s/build/Build/Products/Debug-iphonesimulator/RustPath.app
+
+** BUILD SUCCEEDED **
+
