@@ -1,0 +1,35 @@
+import Foundation
+
+enum Glossary {
+    static let terms: [GlossaryTerm] = [
+        GlossaryTerm(term: "Borrow checker", definition: "The part of the compiler that enforces the borrowing rules: one mutable reference or many immutable ones, and no reference may outlive its data.", lessonID: "borrowing"),
+        GlossaryTerm(term: "Borrowing", definition: "Using a value through a reference (&T or &mut T) without taking ownership of it.", lessonID: "borrowing"),
+        GlossaryTerm(term: "Cargo", definition: "Rust's build tool and package manager. It creates projects, downloads dependencies, builds, tests and runs your code.", lessonID: "hello"),
+        GlossaryTerm(term: "Clone", definition: "A trait for making an explicit deep copy of a value with .clone().", lessonID: "ownership"),
+        GlossaryTerm(term: "Closure", definition: "An anonymous function, written |args| body, that can capture variables from the scope where it is defined.", lessonID: "iterators"),
+        GlossaryTerm(term: "Copy", definition: "A marker trait for simple types (integers, floats, bool, char) that are copied on assignment instead of moved.", lessonID: "ownership"),
+        GlossaryTerm(term: "Crate", definition: "A unit of compilation in Rust: either a binary (a program) or a library. Packages on crates.io are crates.", lessonID: "hello"),
+        GlossaryTerm(term: "crates.io", definition: "The public registry of Rust libraries. Add one to Cargo.toml and Cargo downloads it for you.", lessonID: "hello"),
+        GlossaryTerm(term: "Drop", definition: "What happens when a value's owner goes out of scope: Rust runs its cleanup code and frees its memory.", lessonID: "ownership"),
+        GlossaryTerm(term: "Enum", definition: "A type whose value is exactly one of several named variants, each of which can carry its own data.", lessonID: "enums"),
+        GlossaryTerm(term: "Generics", definition: "Type parameters such as <T> that let one function or type work with many concrete types, with no runtime cost.", lessonID: "traits"),
+        GlossaryTerm(term: "Immutable", definition: "Cannot be changed. Rust variables are immutable unless declared with mut.", lessonID: "variables"),
+        GlossaryTerm(term: "Iterator", definition: "Anything that produces a sequence of values one at a time via next(). Iterator adapters like map and filter are lazy.", lessonID: "iterators"),
+        GlossaryTerm(term: "Lifetime", definition: "The span of code during which a reference is valid. Written as 'a when the compiler needs help relating references.", lessonID: "borrowing"),
+        GlossaryTerm(term: "Macro", definition: "Code that writes code at compile time. Invoked with a !, as in println! or vec!.", lessonID: "hello"),
+        GlossaryTerm(term: "match", definition: "An expression that compares a value against patterns and runs the first arm that fits. It must cover every possibility.", lessonID: "enums"),
+        GlossaryTerm(term: "Move", definition: "Transferring ownership of a value to another variable or function. The original name can no longer be used.", lessonID: "ownership"),
+        GlossaryTerm(term: "Option<T>", definition: "An enum that is either Some(value) or None. Rust uses it instead of null.", lessonID: "enums"),
+        GlossaryTerm(term: "Ownership", definition: "Rust's system for managing memory: every value has exactly one owner, and the value is dropped when the owner goes out of scope.", lessonID: "ownership"),
+        GlossaryTerm(term: "Panic", definition: "An unrecoverable error that stops the current thread, for example indexing past the end of an array.", lessonID: "errors"),
+        GlossaryTerm(term: "Result<T, E>", definition: "An enum that is either Ok(value) or Err(error). Used for operations that can fail.", lessonID: "errors"),
+        GlossaryTerm(term: "rustup", definition: "The installer and version manager for the Rust toolchain.", lessonID: "hello"),
+        GlossaryTerm(term: "Shadowing", definition: "Declaring a new variable with the same name as an earlier one, which hides the earlier one. The type may change.", lessonID: "variables"),
+        GlossaryTerm(term: "Slice", definition: "A borrowed view into part of a collection, such as &str for text or &[T] for arrays and vectors.", lessonID: "borrowing"),
+        GlossaryTerm(term: "Struct", definition: "A custom type that groups related values under named fields.", lessonID: "structs"),
+        GlossaryTerm(term: "Trait", definition: "A set of methods that types can implement to share behaviour, similar to an interface.", lessonID: "traits"),
+        GlossaryTerm(term: "unsafe", definition: "A keyword that unlocks operations the compiler cannot check, like dereferencing raw pointers. Most code never needs it.", lessonID: nil),
+        GlossaryTerm(term: "Vec<T>", definition: "A growable list stored on the heap. Create one with Vec::new() or the vec! macro.", lessonID: "collections"),
+        GlossaryTerm(term: "?", definition: "The question-mark operator: unwraps Ok/Some, or returns the Err/None early from the current function.", lessonID: "errors"),
+    ]
+}
